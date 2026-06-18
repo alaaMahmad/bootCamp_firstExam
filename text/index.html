@@ -3,7 +3,95 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Simple Card Website</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo-wrapper">
+          <img
+            src="images/logo-icon.png"
+            alt="Logo Icon"
+            class="nav-logo-icon"
+          />
+          <div class="nav-logo">PORTFOLIO.</div>
+        </div>
+        <div class="nav-links">
+          <div class="nav-item active">Home</div>
+          <div class="nav-item">About</div>
+          <div class="nav-item">Services</div>
+          <div class="nav-item">Portfolio</div>
+          <div class="nav-item">Contact</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-section">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h1>HI! I'M <span>Alaa Ahmad</span></h1>
+          <div class="hero-subtitle">UX/UI DESIGNER FROM DHAKA, BANGLADESH</div>
+          <button class="hero-btn">➤ HIRE ME</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="card" data-card="1">
+        <div class="card-image">
+          <img
+            src="images/your-image-1.jpg"
+            alt="Creative Design"
+            class="responsive-img"
+          />
+        </div>
+        <div class="card-content">
+          <h3>Creative Design</h3>
+          <div class="card-text">
+            Beautiful, minimalist layouts tailored for the modern web ecosystem.
+          </div>
+          <button class="card-btn">Learn More</button>
+        </div>
+      </div>
+
+      <div class="card" data-card="2">
+        <div class="card-image">
+          <img
+            src="images/your-image-2.jpg"
+            alt="Fast Performance"
+            class="responsive-img"
+          />
+        </div>
+        <div class="card-content">
+          <h3>Fast Performance</h3>
+          <div class="card-text">
+            Optimized code delivery ensuring lighting fast load times for
+            everyone.
+          </div>
+          <button class="card-btn">Learn More</button>
+        </div>
+      </div>
+
+      <div class="card" data-card="3">
+        <div class="card-image">
+          <img
+            src="images/your-image-3.jpg"
+            alt="Easy Customization"
+            class="responsive-img"
+          />
+        </div>
+        <div class="card-content">
+          <h3>Easy Customization</h3>
+          <div class="card-text">
+            Clean structures make it incredibly simple to tweak and make your
+            own.
+          </div>
+          <button class="card-btn">Learn More</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
 </html>
