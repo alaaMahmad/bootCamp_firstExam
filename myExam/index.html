@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Card Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo-wrapper">
+          <img src="images/logo.png" alt="Logo Icon" class="nav-logo-icon" />
+          <div class="nav-logo">GrowSync</div>
+        </div>
+        <div class="nav-links">
+          <a class="nav-item" href="#">Home<span>|</span></a>
+          <a class="nav-item" href="#">About<span>|</span></a>
+          <a class="nav-item" href="#">Services</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contaner">
+      <div class="contaner_contant">
+        <div class="contaner_text_1">
+          <h2>We offer modern solutions for growing your business</h2>
+          <p>We are team of talented designers making websites</p>
+          <button onmouseover="on(this)" onmouseout="out(this)">
+            Get started
+          </button>
+        </div>
+        <img class="imges" src="./images/hero-img.png" />
+      </div>
+
+      <hr />
+      <div class="contaner_contant">
+        <div class="contaner_text_2">
+          <h2>who we are</h2>
+          <p>
+            We are a forward-thinking company dedicated to providing innovative
+            solutions that fuel business growth. With a focus on modern
+            technologies and strategic insights, we help businesses streamline
+            their operations, enhance customer experiences, and scale
+            efficiently. Whether you're looking to improve your digital
+            presence, optimize processes, or drive new revenue streams
+          </p>
+          <button
+            id="button_change"
+            onclick="change('button_change', 'img_id')"
+          >
+            Make A Change
+          </button>
+        </div>
+        <img class="imges" id="img_id" src="./images/about.jpg" />
+      </div>
+      <hr />
+      <div class="cards_headar">
+        <h2>Our services</h2>
+        <button id="add-btn" onclick="addNewCard()">Add services</button>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <img src="./images/values-2.png" />
+          <p>
+            We provide modern, technology-driven solutions tailored to help you
+            adapt, compete, and thrive in an ever-evolving market.
+          </p>
+        </div>
+        <div class="card">
+          <img src="./images/values-1.png" />
+          <p>
+            Whether you're a startup or an established enterprise, we focus on
+            <span class="red">scalable and flexible tools</span> that
+            <span class="underline">support</span>
+            growth at every stage.
+          </p>
+        </div>
+        <div class="card">
+          <img src="./images/values-3.png" />
+          <p>
+            Our services are designed to meet the unique challenges of today
+            while positioning you for tomorrow's opportunities.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
